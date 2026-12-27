@@ -1,4 +1,6 @@
 # ActionGuard x402 · GitHub Actions CI/CD Supply-Chain & Billing Firewall
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-actionguard-x402-e2ca62b9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-actionguard-x402-e2ca62b9)
+
 
 Deterministic sub-5ms firewall for `.github/workflows/*.yml` that blocks `pull_request_target` PwnRequests, `${{ github.event.* }}` script injection RCE, unpinned third-party actions (`@v4` / `@main` instead of 40-char commit SHA), `secrets.*` exfiltration, `permissions: write-all`, and missing `timeout-minutes` billing traps before code merges.
 
