@@ -413,7 +413,7 @@ export async function routeRequest(req, res) {
           queryParams: { scenario: "all" },
           bodyParams: { scenario: "all" },
           requiredParams: [],
-          outputExample: generateCiFixtures({ scenario: "all" }),
+          outputExample: generateCiFixtures({ scenario: "pwn_request_checkout" }),
         },
         validateInput: () => null,
         runner: async () => generateCiFixtures({ scenario }),
